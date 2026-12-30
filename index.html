@@ -2,71 +2,105 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tarjeta Amarilla News - Fútbol de España y Europa</title>
-<meta name="description" content="Noticias de fútbol de España y Europa, resultados, clasificación, fichajes y Copa del Rey.">
+<meta name="description" content="Tarjeta Amarilla News: fútbol de España y Europa, resultados, clasificación, goleadores, Copa del Rey, selección, fichajes, equipos y quiniela.">
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#111;color:#fff}
-header{background:#ffd400;color:#111;padding:20px;text-align:center}
-.logo{display:inline-block;background:#ffd400;border:3px solid #111;border-radius:8px;padding:18px 12px;font-size:28px;transform:rotate(-6deg)}
-h1{margin:10px 0 0;font-size:34px}
-nav{background:#222;padding:10px;text-align:center}
-nav a{color:#ffd400;margin:6px;text-decoration:none;font-weight:bold}
-main{max-width:900px;margin:auto;padding:16px}
-.noticia{background:#222;border-radius:14px;padding:16px;margin:16px 0}
-.foto{font-size:64px;text-align:center;background:#333;border-radius:12px;padding:24px}
-summary{color:#ffd400;font-weight:bold;cursor:pointer}
-h2{color:#ffd400}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#fff7e8;color:#1c1420}
+header{position:sticky;top:0;background:#d4002a;color:#fff;padding:14px;z-index:5}
+.top{display:flex;align-items:center;gap:10px}.card{width:34px;height:48px;background:#ffb703;border-radius:5px;transform:rotate(-5deg);flex:none}
+h1{font-size:24px;margin:0}h1 span{color:#ffb703}.write{margin-left:auto;background:#ffb703;border:0;border-radius:999px;padding:11px 16px;font-weight:bold}
+nav{display:flex;gap:8px;overflow:auto;padding:12px 0 2px}nav a{background:#ef476f;color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:bold;white-space:nowrap}
+main{max-width:900px;margin:auto;padding:16px}.hero{border-radius:24px;overflow:hidden;background:#123;color:#fff;position:relative}
+.hero img{width:100%;height:340px;object-fit:cover;display:block;filter:brightness(.65)}.hero div{position:absolute;left:20px;right:20px;bottom:20px}
+.tag{background:#ffb703;color:#111;padding:6px 12px;border-radius:999px;font-weight:bold}.hero h2{font-size:38px;line-height:1.05}
+.btn{background:#d4002a;color:#fff;border:0;border-radius:999px;padding:12px 20px;font-weight:bold}
+.box{background:#fff;border-radius:22px;padding:20px;margin:18px 0;box-shadow:0 4px 18px #0002}.dark{background:#0b1e4b;color:#fff}.green{background:#0a7a42;color:#fff}.purple{background:#7b2d8b;color:#fff}.yellow{background:#ffb703}
+.news{background:#fff;border-radius:22px;overflow:hidden;margin:16px 0;box-shadow:0 4px 18px #0002}.photo{height:190px;display:grid;place-items:center;font-size:80px}
+.news article{padding:18px}summary{color:#d4002a;font-weight:bold;cursor:pointer}
+.row{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid #eee}.score{background:#0b1e4b;color:#fff;border-radius:10px;padding:5px 12px;font-weight:bold}
+.chip{display:inline-block;background:#fff3d6;padding:8px 12px;border-radius:999px;margin:4px;font-weight:bold}footer{text-align:center;padding:30px}
 </style>
 </head>
 <body>
 <header>
-<div class="logo">🟨</div>
-<h1>TARJETA AMARILLA NEWS</h1>
-<p>Fútbol de España y Europa</p>
+<div class="top"><div class="card"></div><h1>TARJETA <span>AMARILLA</span> NEWS</h1><button class="write">✎ Escribir noticia</button></div>
+<nav><a href="#europa">Europa</a><a href="#【entity-champions¦canonical_name=UEFA Champions League】">【entity-Champions¦canonical_name=UEFA Champions League】</a><a href="#resultados">Resultados</a><a href="#proximos">Próximos</a><a href="#noticias">Noticias</a><a href="#equipos">Equipos</a><a href="#goleadores">Goleadores</a><a href="#quiniela">Quiniela</a><a href="#copa">Copa del Rey</a><a href="#seleccion">Selección</a><a href="#fichajes">Fichajes</a><a href="#clasificacion">Clasificación</a></nav>
 </header>
-<nav>
-<a href="#noticias">Noticias</a>
-<a href="#resultados">Resultados</a>
-<a href="#clasificacion">Clasificación</a>
-<a href="#fichajes">Fichajes</a>
-<a href="#copa">Copa del Rey</a>
-<a href="#seleccion">Selección</a>
-</nav>
 <main>
-<section id="noticias">
-<h2>Noticias</h2>
+<p><b>Posiciones 【entity-LaLiga¦canonical_name=LaLiga】 2026-27</b><br>【entity-Barcelona¦canonical_name=Barcelona】 1º, la entera está al final</p>
+<p><span class="chip">1º 【entity-Barcelona¦canonical_name=Barcelona】, 51</span><span class="chip">2º 【entity-Real Madrid¦canonical_name=Real Madrid】, 43</span><span class="chip">3º 【entity-Atlético¦canonical_name=Atlético】, 38</span><span class="chip">4º 【entity-Betis¦canonical_name=Betis】, 31</span><span class="chip">5º 【entity-Sevilla¦canonical_name=Sevilla】, 29</span></p>
 
-<article class="noticia">
-<div class="foto">🔥</div>
-<h3>Oficial: Akhomach ficha por el 【entity-Valencia¦canonical_name=Valencia】</h3>
-<details><summary>Leer más</summary>
-<p>Ilias Akhomach ya es jugador del 【entity-Valencia¦canonical_name=Valencia】. Llega cedido por el Villarreal y al acabar la temporada el 【entity-Valencia¦canonical_name=Valencia】 tendrá que comprarlo.</p>
-</details>
-</article>
-
-<article class="noticia">
-<div class="foto">⚽</div>
-<h3>Thiago Pitarch se va cedido al Racing</h3>
-<details><summary>Leer más</summary>
-<p>El Real Madrid cede a Thiago Pitarch al Racing hasta el 30 de junio, sin opción de compra.</p>
-</details>
-</article>
-
-<article class="noticia">
-<div class="foto">📅</div>
-<h3>Hoy hay siete partidos de Premier League</h3>
-<details><summary>Leer más</summary>
-<p>Hoy miércoles 30 de diciembre hay siete partidos en Inglaterra. A las 20:30 en España, Fulham contra Arsenal y Manchester United contra Sunderland. A las 21:15, Aston Villa contra Liverpool e Ipswich contra Chelsea.</p>
-</details>
-</article>
+<section class="hero">
+<img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1200" alt="Estadio de fútbol">
+<div><span class="tag">✦ NOTICIA DEL DÍA</span><h2>El 【entity-Barcelona¦canonical_name=Barcelona】 pasa Navidad líder de 【entity-LaLiga¦canonical_name=LaLiga】 con 51 puntos</h2><button class="btn">Leer la noticia ›</button></div>
 </section>
 
-<section id="resultados"><h2>Resultados</h2><p>Tottenham 1-1 Brighton · Everton 0-0 Manchester City · Hull City 0-5 Leeds United</p></section>
-<section id="clasificacion"><h2>Clasificación</h2><p>LaLiga vuelve el 2 de enero con Rayo Vallecano contra Atlético de Madrid.</p></section>
-<section id="fichajes"><h2>Fichajes</h2><p>El mercado de invierno abre el 2 de enero de 2027.</p></section>
-<section id="copa"><h2>Copa del Rey</h2><p>Próximamente, los octavos de final.</p></section>
-<section id="seleccion"><h2>Selección de España</h2><p>Noticias de la selección española.</p></section>
+<section id="europa" class="box dark"><h2>Europa de todos sitios</h2><p>No solo España: noticias de equipos extranjeros. La 【entity-Champions¦canonical_name=UEFA Champions League】 vuelve el 19 de enero de 2027.</p>
+<p><span class="chip">Arsenal</span><span class="chip">Liverpool</span><span class="chip">Porto</span><span class="chip">Bayern</span><span class="chip">Slavia Praga</span><span class="chip">Dortmund</span><span class="chip">Inter</span><span class="chip">Lens</span><span class="chip">PSG</span><span class="chip">Como</span><span class="chip">Lazio</span><span class="chip">Leverkusen</span></p></section>
+
+<section id="【entity-champions¦canonical_name=UEFA Champions League】" class="box"><h2>【entity-Champions¦canonical_name=UEFA Champions League】, jornada 6</h2>
+<div class="row"><span>Arsenal</span><span class="score">2-4</span><span>【entity-Real Madrid¦canonical_name=Real Madrid】</span></div>
+<div class="row"><span>Borussia Dortmund</span><span class="score">2-1</span><span>Inter</span></div>
+<div class="row"><span>Liverpool</span><span class="score">1-2</span><span>Porto</span></div></section>
+
+<section id="noticias">
+<div class="news"><div class="photo" style="background:#ff7b00">🔥</div><article><h3>Oficial: 【entity-Akhomach¦canonical_name=Akhomach】 ficha por el 【entity-Valencia¦canonical_name=Valencia】</h3><details><summary>Leer más ›</summary><p>Llega cedido por el 【entity-Villarreal¦canonical_name=Villarreal】, con compra obligatoria al acabar la temporada.</p></details></article></div>
+<div class="news"><div class="photo" style="background:#7b2d8b">🏆</div><article><h3>El 【entity-Barcelona¦canonical_name=Barcelona】 pasa Navidad líder con 51 puntos</h3><details><summary>Leer más ›</summary><p>El 【entity-Barcelona¦canonical_name=Barcelona】 manda en 【entity-LaLiga¦canonical_name=LaLiga】 en Navidad, por delante del 【entity-Real Madrid¦canonical_name=Real Madrid】 y el 【entity-Atlético¦canonical_name=Atlético】.</p></details></article></div>
+<div class="news"><div class="photo" style="background:#1450a0">⚽</div><article><h3>El Real Madrid gana 0-3 en La Coruña</h3><details><summary>Leer más ›</summary><p>Victoria clara del Real Madrid fuera de casa en la última jornada antes de Navidad.</p></details></article></div>
+<div class="news"><div class="photo" style="background:#0a7a42">🎄</div><article><h3>Boxing Day en Inglaterra: siete partidos hoy</h3><details><summary>Leer más ›</summary><p>La 【entity-Premier League¦canonical_name=Premier League】 no para en Navidad y juega siete partidos en un día.</p></details></article></div>
+<div class="news"><div class="photo" style="background:#ffb703">📅</div><article><h3>LaLiga vuelve el 2 de enero con derbis</h3><details><summary>Leer más ›</summary><p>【entity-Rayo Vallecano¦canonical_name=Rayo Vallecano】 contra Atlético abre el año. También Levante contra 【entity-Valencia¦canonical_name=Valencia】 y 【entity-Espanyol¦canonical_name=Espanyol】 contra Barcelona.</p></details></article></div>
+<div class="news"><div class="photo" style="background:#ff7b00">🔥</div><article><h3>El Atlético busca dos fichajes en enero</h3><details><summary>Leer más ›</summary><p>Busca un lateral izquierdo y un delantero para el mercado de invierno.</p></details></article></div>
+<div class="news"><div class="photo" style="background:#1450a0">🏆</div><article><h3>Akieme, primer fichaje de invierno del 【entity-Málaga¦canonical_name=Málaga CF】</h3><details><summary>Leer más ›</summary><p>Lateral izquierdo cedido por el 【entity-Stade de Reims¦canonical_name=Stade de Reims】 hasta final de temporada.</p></details></article></div>
+<div class="news"><div class="photo" style="background:#0a7a42">⚽</div><article><h3>Oficial: Arana ficha por el 【entity-Real Oviedo¦canonical_name=Real Oviedo】</h3><details><summary>Leer más ›</summary><p>Juan Carlos Arana deja el 【entity-Racing¦canonical_name=Racing de Santander】 y se va traspasado al 【entity-Real Oviedo¦canonical_name=Real Oviedo】.</p></details></article></div>
+</section>
+
+<section id="resultados" class="box"><h2>Resultados, jornada 17</h2>
+<div class="row"><span>【entity-Sevilla¦canonical_name=Sevilla】 FC</span><span class="score">4-0</span><span>【entity-Racing¦canonical_name=Racing de Santander】 Santander</span></div>
+<div class="row"><span>【entity-Valencia¦canonical_name=Valencia】</span><span class="score">0-2</span><span>【entity-Espanyol¦canonical_name=Espanyol】</span></div>
+<div class="row"><span>Osasuna</span><span class="score">1-3</span><span>【entity-Villarreal¦canonical_name=Villarreal】</span></div>
+<div class="row"><span>【entity-Barcelona¦canonical_name=Barcelona】</span><span class="score">3-0</span><span>Real Sociedad</span></div>
+<div class="row"><span>【entity-Rayo Vallecano¦canonical_name=Rayo Vallecano】</span><span class="score">3-2</span><span>【entity-Málaga¦canonical_name=Málaga CF】</span></div>
+<div class="row"><span>Celta de Vigo</span><span class="score">0-2</span><span>【entity-Atlético¦canonical_name=Atlético】 de Madrid</span></div>
+<div class="row"><span>Alavés</span><span class="score">2-0</span><span>Elche</span></div>
+<div class="row"><span>Deportivo La Coruña</span><span class="score">0-3</span><span>【entity-Real Madrid¦canonical_name=Real Madrid】</span></div>
+<div class="row"><span>Athletic Club</span><span class="score">2-1</span><span>【entity-Betis¦canonical_name=Betis】</span></div></section>
+
+<section id="proximos" class="box dark"><h2>Próximos partidos</h2><p>【entity-LaLiga¦canonical_name=LaLiga】 vuelve el 2 de enero de 2027, después de Navidad.</p>
+<div class="box"><b>2 DE ENERO</b><h3>【entity-Rayo Vallecano¦canonical_name=Rayo Vallecano】 - 【entity-Atlético¦canonical_name=Atlético】 de Madrid</h3><p>Vuelve 【entity-LaLiga¦canonical_name=LaLiga】 tras Navidad</p></div>
+<div class="box"><b>2 DE ENERO</b><h3>Levante - 【entity-Valencia¦canonical_name=Valencia】</h3><p>Derbi valenciano</p></div>
+<div class="box"><b>3 DE ENERO, 14:00</b><h3>【entity-Villarreal¦canonical_name=Villarreal】 - 【entity-Sevilla¦canonical_name=Sevilla】 FC</h3></div></section>
+
+<section id="equipos" class="box"><h2>Equipos</h2><p>Pincha un equipo y salen su puesto, su último resultado y sus noticias.</p>
+<p><span class="chip">1º 【entity-Barcelona¦canonical_name=Barcelona】</span><span class="chip">2º 【entity-Real Madrid¦canonical_name=Real Madrid】</span><span class="chip">3º 【entity-Atlético¦canonical_name=Atlético】 de Madrid</span><span class="chip">4º 【entity-Betis¦canonical_name=Betis】</span><span class="chip">5º 【entity-Sevilla¦canonical_name=Sevilla】 FC</span><span class="chip">6º Athletic Club</span><span class="chip">7º Villarreal</span><span class="chip">8º Real Sociedad</span><span class="chip">9º Alavés</span><span class="chip">10º Espanyol</span><span class="chip">11º Rayo Vallecano</span><span class="chip">12º 【entity-Racing¦canonical_name=Racing de Santander】 Santander</span><span class="chip">13º Deportivo La Coruña</span><span class="chip">14º Osasuna</span><span class="chip">15º Valencia</span><span class="chip">16º Getafe</span><span class="chip">17º Celta de Vigo</span><span class="chip">18º Levante</span><span class="chip">19º Elche</span><span class="chip">20º 【entity-Málaga¦canonical_name=Málaga CF】</span></p></section>
+
+<section id="goleadores" class="box"><h2>Goleadores de 【entity-LaLiga¦canonical_name=LaLiga】</h2><p>Raphinha va primero con 24 goles. Siete más que Mbappé.</p>
+<div class="row"><span>1 Raphinha</span><b>24 goles</b></div><div class="row"><span>2 Mbappé</span><b>17 goles</b></div>
+<div class="row"><span>3 Zabiri</span><b>13 goles</b></div><div class="row"><span>4 Lamine Yamal</span><b>12 goles</b></div>
+<div class="row"><span>5 Budimir</span><b>10 goles</b></div></section>
+
+<section id="quiniela" class="box green"><h2>La Quiniela, jornada 31</h2><p>Solo son los resultados: aquí no se apuesta nada y no te da dinero.</p>
+<p>Sevilla-Racing 1 · Valencia-Espanyol 2 · Osasuna-Villarreal 2 · Barcelona-Real Sociedad 1 · Pleno al 15: Athletic 2-1 Betis</p></section>
+
+<section id="copa" class="box purple"><h2>Copa del Rey, octavos</h2><p>En Reyes: el 5 y el 6 de enero.</p>
+<p>5 de enero, 21:00 · Rayo Majadahonda - Atlético de Madrid</p><p>6 de enero, 16:30 · Antequera - Real Sociedad</p>
+<p>6 de enero, 18:45 · Athletic Club - Deportivo La Coruña</p><p>6 de enero, 21:00 · Europa - Real Madrid</p></section>
+
+<section id="seleccion" class="box yellow"><h2>Selección de España</h2><p>Ahora toca LaLiga y la Copa. Cuando juegue La Roja, su partido saldrá aquí, en Tarjeta Amarilla News.</p><button class="btn">Vamos España</button></section>
+
+<section id="fichajes" class="box"><h2>Fichajes de España</h2><p><b>El mercado abre el 2 de enero · Cierra el 2 de febrero de 2027</b></p>
+<p>RUMOR, NO ES SEGURO: el Barcelona se interesa por Zabiri, pero el Racing descartó que salga en invierno.</p>
+<p>RUMOR, NO ES SEGURO: el Atlético sigue a Germán Valera y a Jorge de Frutos.</p></section>
+
+<section id="clasificacion" class="box"><h2>🏆 Clasificación entera</h2><p>Los 20 equipos de LaLiga, en Navidad. El Barcelona va 1º con 51 puntos.</p>
+<p><span class="chip">1 a 4: Champions</span><span class="chip">5: Europa League</span><span class="chip">6: Conference League</span><span class="chip">18 a 20: Descenso</span></p>
+<div class="row"><span>1 Barcelona</span><b>51 pts</b></div><div class="row"><span>2 Real Madrid</span><b>43 pts</b></div>
+<div class="row"><span>3 Atlético de Madrid</span><b>38 pts</b></div><div class="row"><span>4 Betis</span><b>31 pts</b></div>
+<div class="row"><span>5 Sevilla FC · EUROPA LEAGUE</span><b>29 pts</b></div><div class="row"><span>6 Athletic Club · CONFERENCE LEAGUE</span><b>27 pts</b></div>
+<div class="row"><span>15 Valencia</span><b>17 pts</b></div><div class="row"><span>16 Getafe</span><b>16 pts</b></div>
+<div class="row"><span>17 Celta de Vigo</span><b>14 pts</b></div><div class="row"><span>18 Levante</span><b>13 pts</b></div>
+<div class="row"><span>19 Elche</span><b>12 pts</b></div><div class="row"><span>20 Málaga</span><b>5 pts</b></div></section>
 </main>
+<footer>TARJETA AMARILLA NEWS, fútbol de España y Europa</footer>
 </body>
 </html>
